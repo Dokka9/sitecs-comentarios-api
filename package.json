@@ -1,0 +1,6 @@
+{
+  "name": "sitecs-comentarios-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Função serverless para salvar comentários no JSONBin sem expor a chave no navegador"
+}
